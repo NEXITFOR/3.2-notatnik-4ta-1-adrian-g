@@ -16,3 +16,5 @@ Kolor wraca do łąki.
 
 Wynik końcowy to aplikacja zapisująca jedną linię, kilka linii oraz polskie znaki
 w tym samym formacie i zawsze wstawiająca najnowszą notatkę na górę.
+
+Status rundy: trzy różne przykłady zapisane.
