@@ -11,3 +11,5 @@ i zaproponuj poprawioną wersję.
 Poprawiona wersja miała wymagać jednego pliku UTF-8 `notatki.md`,
 nowego wpisu na początku, pustej linii między wpisami oraz obsługi błędów zapisu.
 Rezultat porównano z ręcznie zdefiniowanym formatem z rundy 2.
+
+Status rundy: wynik meta-promptu zapisano do kopii.
