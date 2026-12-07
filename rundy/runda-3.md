@@ -13,3 +13,5 @@ minutnik z historią sesji
 
 Wynik aplikacji powinien zachować ten sam układ, oddzielić wpisy pustą linią
 i umieszczać nowy wpis przed wcześniejszymi.
+
+Status rundy: jeden przykład zapisany jako wzorzec.
