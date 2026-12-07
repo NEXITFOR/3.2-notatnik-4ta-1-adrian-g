@@ -21,3 +21,5 @@ Treść pierwszej notatki z polskim znakiem: ą.
 ```
 
 Plik jest zapisany z kodowaniem UTF-8 bez BOM.
+
+Status rundy: format zapisany i sprawdzony w repozytorium.
