@@ -25,3 +25,9 @@ dane pomocnicze oddzielnie od instrukcji:
 odczytano 7 grudnia 2026. Rada pokazala, że jednoznaczny format i oddzielenie
 przykładu od treści notatki upraszczają poprawne generowanie wpisów i odczytywanie
 wyniku z aplikacji.
+
+## Obsluga bledu zapisu
+
+SaveButton uzywa bloku `try/catch`. Jesli `notatki.md` jest tylko do odczytu,
+lub folder lub dysk uniemożliwiają zapis, aplikacja pokazuje komunikat pod przyciskiem
+i nie zamyka okna. Po przywróceniu możliwości zapisu ponowna próba pokazuje "Zapisano".
