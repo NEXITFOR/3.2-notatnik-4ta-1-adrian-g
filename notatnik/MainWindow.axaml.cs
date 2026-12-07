@@ -3,9 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Text;
-using Avalonia;
 using Avalonia.Controls;
-using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Interactivity;
 
 namespace notatnik;
@@ -13,7 +11,7 @@ namespace notatnik;
 public partial class MainWindow : Window
 {
     private readonly string notesPath =
-        Path.Combine(Directory.GetCurrentDirectory(), "notatki.md");
+        Path.Combine(FindProjectDirectory(), "notatki.md");
 
     public MainWindow()
     {
@@ -101,5 +99,36 @@ public partial class MainWindow : Window
         }
 
         return entries;
+    }
+
+    private static string FindProjectDirectory()
+    {
+        var candidates = new[]
+        {
+            Directory.GetCurrentDirectory(),
+            AppContext.BaseDirectory
+        };
+
+        foreach (var candidate in candidates)
+        {
+            var directory = new DirectoryInfo(candidate);
+
+            while (directory != null)
+            {
+                if (File.Exists(Path.Combine(directory.FullName, "notatnik", "notatnik.csproj")))
+                {
+                    return Path.Combine(directory.FullName, "notatnik");
+                }
+
+                if (File.Exists(Path.Combine(directory.FullName, "notatnik.csproj")))
+                {
+                    return directory.FullName;
+                }
+
+                directory = directory.Parent;
+            }
+        }
+
+        return Directory.GetCurrentDirectory();
     }
 }
